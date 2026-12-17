@@ -26,6 +26,8 @@ The public songbook is at `/`; the admin sign-in and song management screen is a
 
 The app includes this project's public Supabase URL and publishable key as fallbacks, so a Vercel build can connect to live songs without `.env.local`. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in Vercel's project environment settings to override them for another project; changes take effect after a new deployment. The publishable key is intended for browser use and is protected by the database's row-level security. Never use a Supabase `service_role` key in this app.
 
+Connect Vercel to the GitHub repository `Dabimaru/VCICM_Lyrics` with `main` as the production branch to deploy automatically on pushes.
+
 ## Song content
 
 - Each song has an original key and an ordered set of sections: Intro, Verse 1–3, Pre-Chorus, Chorus, Bridge, and Outro. Admins can add, remove, reorder, and repeat these sections.
